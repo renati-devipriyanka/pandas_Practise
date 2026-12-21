@@ -1,0 +1,11 @@
+order_id,product,quantity,amount,discount
+201,Phone,2,6788,10
+202,Phone,7,4096,15
+203,Headphones,1,11975,15
+204,Keyboard,1,6668,0
+205,Tablet,7,10295,15
+206,Headphones,6,8061,10
+207,Tablet,2,8758,5
+208,Keyboard,6,17116,0
+209,Laptop,4,6871,0
+210,Headphones,1,14869,5
