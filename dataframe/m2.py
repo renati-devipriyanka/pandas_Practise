@@ -1,0 +1,13 @@
+import pandas as pd
+df=pd.read_csv("files/sales1.csv")
+print(df)
+print("first five rows of data frame",df.head())
+print("last five rows of data frame",df.tail())
+print("information of data frame")
+df.info()
+print("mathematical stastics")
+print(df.select_dtypes(include=object))
+print("nunique of dataframe")
+print(df.nunique())
+print("count of data")
+print(df.count())
